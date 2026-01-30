@@ -101,11 +101,6 @@ The platform follows a **client–server architecture**:
 
 ---
 
-## 📸 Screenshots
-
-*(Add screenshots of the application UI here)*
-
----
 
 ## 🔮 Future Enhancements
 
